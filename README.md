@@ -14,7 +14,7 @@
 
 [![Website](https://img.shields.io/badge/Website-lucacavallaro.it-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lucacavallaro.it)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/luca-cavallaro-677630215)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/__iamluke_it__)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/lucacavallaro.dev)
 [![Gmail](https://img.shields.io/badge/Email-lucacavallaro.itdeveloper@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucacavallaro.itdeveloper@gmail.com)
 
 ---

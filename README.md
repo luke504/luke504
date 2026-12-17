@@ -1,20 +1,16 @@
-<p align="right">Italian · <a href="docs/README.es.md">Español</a> · <a href="docs/README.fr.md">Français</a> · <a href="docs/README.it.md">Italiano</a></p>
+<p align="right"><b>Italiano</b> · <a href="./README.en.md">English</a> · <a href="./README.es.md">Español</a> · <a href="./README.fr.md">Français</a></p>
 
-# 👋 Ciao, sono Luca Cavallaro / Hi, I'm Luca Cavallaro
+# 👋 Ciao, sono Luca Cavallaro
 
 ### 💻 Full Stack Developer & 📱 Social Media Manager
 
-🇮🇹 Trasformo idee in soluzioni digitali concrete. Sviluppo applicazioni web moderne e gestisco strategie social efficaci per far crescere la tua presenza online.
+Trasformo idee in soluzioni digitali concrete. Sviluppo applicazioni web moderne e gestisco strategie social efficaci per far crescere la tua presenza online.
 
-🇬🇧 I turn ideas into concrete digital solutions. I build modern web applications and manage effective social strategies to grow your online presence.
-
-🇪🇸 Convierto las ideas en soluciones digitales concretas. Desarrollo aplicaciones web modernas y gestiono estrategias eficaces en redes sociales para potenciar tu presencia en Internet.
-
-📍 Valencia, ES · 💼 Freelance disponibile / Available · ⏳ 5+ anni di esperienza / years of experience
+📍 Valencia, ES · 💼 Freelance disponibile · ⏳ 5+ anni di esperienza
 
 ---
 
-## 🌐 Socials & Contatti / Contacts
+## 🌐 Social & Contatti
 
 [![Website](https://img.shields.io/badge/Website-lucacavallaro.it-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lucacavallaro.it)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/luca-cavallaro-677630215)
@@ -23,17 +19,17 @@
 
 ---
 
-## 👤 Info Personali / Personal Info
+## 👤 Info Personali
 
 | | |
 |---|---|
-| 👤 **Nome / Name** | Luca Cavallaro |
-| 🎂 **Età / Age** | 23 anni / years old |
-| 🇮🇹 **Nazionalità / Nationality** | Italiana / Italian |
-| 📍 **Dove / Where** | Valencia, ES |
-| 💼 **Freelance** | ✅ Disponibile / Available |
-| 🗣️ **Lingue / Languages** | 🇮🇹 Italiano · 🇬🇧 English · 🇪🇸 Español |
-| ⏳ **Esperienza / Experience** | 5+ anni / years |
+| 👤 **Nome** | Luca Cavallaro |
+| 🎂 **Età** | 23 anni |
+| 🇮🇹 **Nazionalità** | Italiana |
+| 📍 **Dove** | Valencia, ES |
+| 💼 **Freelance** | ✅ Disponibile |
+| 🗣️ **Lingue** | 🇮🇹 Italiano · 🇬🇧 English · 🇪🇸 Español |
+| ⏳ **Esperienza** | 5+ anni |
 
 ---
 
@@ -65,7 +61,7 @@
 ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
+![Render](https://img.shields.io/badge/Render-%2346E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
 
 ### 🎨 Design & Tools
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
@@ -79,10 +75,9 @@
 
 ---
 
-## 💼 I Miei Servizi / My Services
+## 💼 I Miei Servizi
 
-🇮🇹 Soluzioni digitali complete per trasformare la tua presenza online e far crescere il tuo business in modo sostenibile.
-🇬🇧 Complete digital solutions to transform your online presence and grow your business sustainably.
+Soluzioni digitali complete per trasformare la tua presenza online e far crescere il tuo business in modo sostenibile.
 
 ### 🌐 Sviluppo Web Full Stack — *da €150*
 Siti vetrina, e-commerce, prenotazioni online e menù digitali. Soluzioni complete dalla progettazione al deployment.
@@ -115,14 +110,13 @@ Fotografia, video e contenuti visivi professionali che raccontano il tuo brand e
 - Video aziendali
 - Motion graphics
 
-> 🇮🇹 Tutti i prezzi sono indicativi e soggetti a preventivo personalizzato. Costi di server, hosting e dominio esclusi.
-> 🇬🇧 All prices are indicative and subject to a custom quote. Server, hosting and domain costs excluded.
+> Tutti i prezzi sono indicativi e soggetti a preventivo personalizzato. Costi di server, hosting e dominio esclusi.
 
 ---
 
-## 📦 Pacchetti Pronti / Ready Packages
+## 📦 Pacchetti Pronti
 
-| Pacchetto / Package | Prezzo / Price | Descrizione / Description |
+| Pacchetto | Prezzo | Descrizione |
 |---|---|---|
 | 🔗 **Link in Bio** | €150 | Mini-sito per Instagram/TikTok |
 | 🍽️ **Menù Digitale** | €300 | Menù QR code interattivo |
@@ -133,7 +127,7 @@ Fotografia, video e contenuti visivi professionali che raccontano il tuo brand e
 
 ---
 
-## 🚀 Progetti in Evidenza / Featured Projects
+## 🚀 Progetti in Evidenza
 
 ### ⭐ 🥤 Siesta24 — `Completato` ✅
 **Sito web + SEO + Social**
@@ -171,22 +165,22 @@ Sito per attività turistica sull'Etna con prenotazioni online, galleria e gesti
 `React` `Next.js` `TypeScript` `SCSS` `SEO` `Social Media`
 
 ---
-# 📊 GitHub Stats:
+
+# 📊 Statistiche GitHub:
 ![](https://github-readme-stats.vercel.app/api?username=luke504&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=luke504&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=luke504&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
 
-## 💬 Parliamone! / Let's talk!
+## 💬 Parliamone!
 
-🇮🇹 Hai un progetto in mente? Scrivimi direttamente o richiedi un preventivo gratuito sul mio sito.
-🇬🇧 Got a project in mind? Contact me directly or request a free quote on my website.
+Hai un progetto in mente? Scrivimi direttamente o richiedi un preventivo gratuito sul mio sito.
 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Scrivimi-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/)
 [![Preventivo](https://img.shields.io/badge/Preventivo-Gratuito-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lucacavallaro.it)
 [![Email](https://img.shields.io/badge/Email-Scrivimi-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucacavallaro.itdeveloper@gmail.com)
 
 ---
-<p align="center"><i>⭐️ Se ti piace quello che faccio, lasciami una stella sui miei repo! / If you like what I do, leave a star on my repos!</i></p>
+<p align="center"><i>⭐️ Se ti piace quello che faccio, lasciami una stella sui miei repo!</i></p>
 <p align="center">© 2026 Luca Cavallaro — Full Stack Developer</p>

@@ -5,6 +5,7 @@
 🇮🇹 Trasformo idee in soluzioni digitali concrete. Sviluppo applicazioni web moderne e gestisco strategie social efficaci per far crescere la tua presenza online.
 
 🇬🇧 I turn ideas into concrete digital solutions. I build modern web applications and manage effective social strategies to grow your online presence.
+
 🇪🇸 Convierto las ideas en soluciones digitales concretas. Desarrollo aplicaciones web modernas y gestiono estrategias eficaces en redes sociales para potenciar tu presencia en Internet.
 📍 Valencia, ES · 💼 Freelance disponibile / Available · ⏳ 5+ anni di esperienza / years of experience
 

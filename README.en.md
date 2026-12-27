@@ -1,4 +1,4 @@
-<p align="right"><a href="../README.md">Italiano</a> · <b>English</b> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a></p>
+<p align="right"><a href="README.md">Italiano</a> · <b>English</b> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a></p>
 
 # 👋 Hi, I'm Luca Cavallaro
 

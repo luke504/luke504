@@ -10,12 +10,13 @@ I turn ideas into concrete digital solutions. I build modern web applications an
 
 ---
 
-## 🌐 Socials & Contacts
+## 🌐 Social & Contatti
 
-[![Website](https://img.shields.io/badge/Website-lucacavallaro.it-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lucacavallaro.it)
+[![🌐](https://img.shields.io/badge/Website-lucacavallaro.it-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lucacavallaro.it)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/luca-cavallaro-677630215)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/lucacavallaro.dev)
-[![Gmail](https://img.shields.io/badge/Email-lucacavallaro.itdeveloper@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucacavallaro.itdeveloper@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucacavallaro.itdeveloper@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2325D366.svg?style=for-the-badge&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send/?phone=%2B34651832899&text&type=phone_number&app_absent=0)
 
 ---
 
